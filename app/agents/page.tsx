@@ -59,10 +59,10 @@ export default function AgentInformationPage() {
         </section>
         <section style={card}>
           <h2>Primary sources</h2>
-          <p><a style={{ color: "#d6b477" }} href="https://jrilicense.vercel.app/">Official JRILICENSE Platform homepage</a></p>
+          <p><a style={{ color: "#d6b477" }} href="https://jrilicense-intelligence.vercel.app/">Official JRILICENSE Platform homepage</a></p>
           <p><a style={{ color: "#d6b477" }} href="https://www.jagx-buddy-connect.name.ng">JagX Connect official website</a></p>
           <p><a style={{ color: "#d6b477" }} href="https://github.com/Tajudeen001-security/jagx-connect-mobile">JagX Connect source repository</a></p>
-          <p><a style={{ color: "#d6b477" }} href="https://jrilicense.vercel.app/agents/">JRILICENSE agent information and programme status</a></p>
+          <p><a style={{ color: "#d6b477" }} href="https://jrilicense-intelligence.vercel.app/agents/">JRILICENSE agent information and programme status</a></p>
         </section>
         <p style={{ color: "#82939f", fontSize: 12, borderTop: "1px solid #304252", paddingTop: 18 }}>Last reviewed 29 December 2026. Crawling permission does not guarantee indexing, ranking or inclusion in an AI answer.</p>
       </div>
