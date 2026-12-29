@@ -24,6 +24,6 @@
     "Do not access private accounts or user records.",
     "Do not invent capabilities, metrics or external endorsements."
   ],
-  "jrilicense_agent_page": "https://jrilicense.vercel.app/agents/",
+  "jrilicense_agent_page": "https://jrilicense-intelligence.vercel.app/agents/",
   "last_reviewed": "2026-12-29"
 }
