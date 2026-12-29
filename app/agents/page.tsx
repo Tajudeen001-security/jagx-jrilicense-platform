@@ -1,3 +1,5 @@
+import type { CSSProperties } from "react";
+
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
@@ -7,7 +9,7 @@ export const metadata: Metadata = {
   robots: { index: true, follow: true },
 };
 
-const shell: React.CSSProperties = {
+const shell: CSSProperties = {
   minHeight: "100vh",
   background: "radial-gradient(circle at 85% 5%, #263448 0, transparent 36%), #0b1118",
   color: "#edf3f5",
@@ -15,14 +17,14 @@ const shell: React.CSSProperties = {
   fontFamily: "system-ui, sans-serif",
   lineHeight: 1.7,
 };
-const card: React.CSSProperties = {
+const card: CSSProperties = {
   background: "#111d28",
   border: "1px solid #304252",
   borderRadius: 16,
   padding: 22,
   margin: "15px 0",
 };
-const muted: React.CSSProperties = { color: "#b4c2cc" };
+const muted: CSSProperties = { color: "#b4c2cc" };
 
 export default function AgentInformationPage() {
   return (
